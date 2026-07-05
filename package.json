@@ -1,0 +1,49 @@
+{
+  "name": "evolink-gemini-omni-flash",
+  "version": "1.0.0",
+  "description": "EvoLink API examples and agent skill for the Gemini Omni Flash video family.",
+  "readmeFilename": "README.md",
+  "scripts": {
+    "pack:staged": "bash scripts/publish-npm.sh --dry-run"
+  },
+  "bin": {
+    "evolink-gemini-omni-flash": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "llms-install.md",
+    "_meta.json",
+    "docs/",
+    "scripts/",
+    "references/",
+    "examples/",
+    "assets/",
+    "LICENSE"
+  ],
+  "keywords": [
+    "gemini-omni-flash",
+    "gemini-omni-flash-text-to-video",
+    "gemini-omni-flash-image-to-video",
+    "gemini-omni-flash-reference-to-video",
+    "gemini-omni-flash-video-edit",
+    "text-to-video",
+    "image-to-video",
+    "reference-to-video",
+    "video-edit",
+    "video-generation",
+    "evolink",
+    "api",
+    "agent-skill"
+  ],
+  "author": "EvoLink AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Evolink-AI/gemini-omni-flash-api-skill.git"
+  },
+  "homepage": "https://evolink.ai/gemini-omni",
+  "engines": {
+    "node": ">=16"
+  }
+}
