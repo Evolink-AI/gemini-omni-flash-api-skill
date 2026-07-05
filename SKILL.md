@@ -49,6 +49,14 @@ Before creating a generation task:
 4. Save it as `EVOLINK_API_KEY` for the current session.
 5. Validate it with `GET https://api.evolink.ai/v1/credits`. This is a non-generating endpoint and does not spend generation credits.
 6. After validation succeeds, tell the user: `The skill is ready.`
+7. For the first real call, default to one of the starter templates below unless the user explicitly approves a different prompt and cost boundary.
+
+Starter templates for the first real call:
+
+| Template | Estimated credits | Use when |
+|---|---:|---|
+| Starter template 1 | under 10 credits | The user wants a safe text-to-video smoke test: `Create a 6-second text-to-video clip of a glass marble rolling down a wooden track, no dialogue`. |
+| Starter template 2 | under 10 credits | The user has one public product image URL: `Animate one product image with a slow clockwise turn, no dialogue`. |
 
 ## Input Selection
 

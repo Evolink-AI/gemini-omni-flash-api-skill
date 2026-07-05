@@ -22,6 +22,13 @@ Get an EvoLink API key before the first real generation:
 
 [Get an EvoLink API key](https://evolink.ai/dashboard/keys?utm_source=npm&utm_medium=package&utm_campaign=gemini-omni-flash)
 
+After validating the key with `GET /v1/credits`, use one of these first-call starter templates unless the user approves a different prompt and cost boundary:
+
+| Template | Estimated credits | Prompt |
+|---|---:|---|
+| Starter template 1 | under 10 credits | Create a 6-second text-to-video clip of a glass marble rolling down a wooden track, no dialogue |
+| Starter template 2 | under 10 credits | Animate one product image with a slow clockwise turn, no dialogue |
+
 ## Dry Runs
 
 ```bash

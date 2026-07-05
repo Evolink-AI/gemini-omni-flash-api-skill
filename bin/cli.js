@@ -574,6 +574,9 @@ function printSuccess(installPath) {
   console.log('     ' + cyan(SKILL_SLUG));
   console.log('  3. ' + dim('Get started! Example:'));
   console.log('     ' + dim('"Use Gemini Omni Flash to create a text-to-video test output"'));
+  console.log('  4. ' + dim('Starter templates for the first real call after key validation:'));
+  console.log('     ' + dim('Starter template 1 · estimated credits: under 10 · "Create a 6-second text-to-video clip of a glass marble rolling down a wooden track, no dialogue"'));
+  console.log('     ' + dim('Starter template 2 · estimated credits: under 10 · "Animate one product image with a slow clockwise turn, no dialogue"'));
   console.log(green('  The skill is ready. Use this skill by asking your agent: "Use Gemini Omni Flash to create or edit a short video"'));
   console.log('');
   console.log(dim('  Docs:      https://github.com/Evolink-AI/gemini-omni-flash-api-skill'));

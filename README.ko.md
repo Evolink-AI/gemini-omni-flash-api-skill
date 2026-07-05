@@ -110,6 +110,13 @@ AGENT_NEXT_ACTION=open_key_url_then_collect_key
 ENV_VAR_EXPORT=export EVOLINK_API_KEY=your_key_here
 ```
 
+After the agent validates the key with `GET /v1/credits`, use one of these low-credit starter templates for the first real generation unless the user approves a different prompt and cost boundary:
+
+| Template | Estimated credits | Prompt |
+|---|---:|---|
+| Starter template 1 | under 10 credits | Create a 6-second text-to-video clip of a glass marble rolling down a wooden track, no dialogue |
+| Starter template 2 | under 10 credits | Animate one product image with a slow clockwise turn, no dialogue |
+
 <a id="api-quick-start"></a>
 
 ## API Quick Start

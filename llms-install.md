@@ -90,6 +90,13 @@ After validation succeeds, tell the user:
 The skill is ready. You can ask: Use Gemini Omni Flash to create a 6-second text-to-video clip, animate this image, use these reference images, or edit this source video.
 ```
 
+For the first real call after key validation, use one of these starter templates unless the user approves a different prompt and cost boundary:
+
+| Template | Estimated credits | Prompt |
+|---|---:|---|
+| Starter template 1 | under 10 credits | Create a 6-second text-to-video clip of a glass marble rolling down a wooden track, no dialogue |
+| Starter template 2 | under 10 credits | Animate one product image with a slow clockwise turn, no dialogue |
+
 ## Variant Map
 
 | Mode | Model ID | Required media input | Unsupported parameters |
