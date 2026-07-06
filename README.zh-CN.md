@@ -196,10 +196,10 @@ Flow:
 - [Callbacks](./docs/callbacks.md)
 - [Errors](./docs/errors.md)
 - Official docs:
-  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-text-to-video
-  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-image-to-video
-  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-reference-to-video
-  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-video-edit
+  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-text-to-video?utm_source=github&utm_medium=readme&utm_campaign=gemini-omni-flash-api-skill
+  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-image-to-video?utm_source=github&utm_medium=readme&utm_campaign=gemini-omni-flash-api-skill
+  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-reference-to-video?utm_source=github&utm_medium=readme&utm_campaign=gemini-omni-flash-api-skill
+  - https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-video-edit?utm_source=github&utm_medium=readme&utm_campaign=gemini-omni-flash-api-skill
 
 <a id="showcase"></a>
 
