@@ -51,5 +51,5 @@ Installer runtime URLs use the install touchpoint. This npm page uses `utm_sourc
 
 ## Documentation
 
-- Model page: https://evolink.ai/gemini-omni
+- Model page: https://evolink.ai/gemini-omni?utm_source=npm&utm_medium=package&utm_campaign=gemini-omni-flash&utm_content=model_page
 - GitHub repository: https://github.com/Evolink-AI/gemini-omni-flash-api-skill

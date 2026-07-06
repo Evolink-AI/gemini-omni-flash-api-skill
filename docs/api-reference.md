@@ -26,10 +26,10 @@ Poll with:
 
 | Mode | Model ID | Required media input | Unsupported parameters | Docs URL |
 |---|---|---|---|---|
-| text-to-video | `gemini-omni-flash-text-to-video` | none | none | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-text-to-video |
-| image-to-video | `gemini-omni-flash-image-to-video` | exactly 1 `image_urls` item | none | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-image-to-video |
-| reference-to-video | `gemini-omni-flash-reference-to-video` | 1~6 `image_urls` items | none | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-reference-to-video |
-| video-edit | `gemini-omni-flash-video-edit` | exactly 1 `video_urls` item | `duration`, `aspect_ratio` | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-video-edit |
+| text-to-video | `gemini-omni-flash-text-to-video` | none | none | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-text-to-video?utm_source=github&utm_medium=docs&utm_campaign=gemini-omni-flash-api-skill&utm_content=text_to_video_docs |
+| image-to-video | `gemini-omni-flash-image-to-video` | exactly 1 `image_urls` item | none | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-image-to-video?utm_source=github&utm_medium=docs&utm_campaign=gemini-omni-flash-api-skill&utm_content=image_to_video_docs |
+| reference-to-video | `gemini-omni-flash-reference-to-video` | 1~6 `image_urls` items | none | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-reference-to-video?utm_source=github&utm_medium=docs&utm_campaign=gemini-omni-flash-api-skill&utm_content=reference_to_video_docs |
+| video-edit | `gemini-omni-flash-video-edit` | exactly 1 `video_urls` item | `duration`, `aspect_ratio` | https://docs.evolink.ai/en/api-manual/video-series/gemini-omni-flash/gemini-omni-flash-video-edit?utm_source=github&utm_medium=docs&utm_campaign=gemini-omni-flash-api-skill&utm_content=video_edit_docs |
 
 ## Text-to-Video
 
